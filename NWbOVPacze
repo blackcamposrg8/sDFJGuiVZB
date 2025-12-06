@@ -1,0 +1,13 @@
+```python
+import random
+
+def generate_random_number(min_num, max_num):
+    return random.randint(min_num, max_num)
+
+num1 = generate_random_number(1, 100)
+num2 = generate_random_number(50, 200)
+
+result = num1 + num2
+
+print(result)
+```
